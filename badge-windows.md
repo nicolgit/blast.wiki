@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"latest build","message":"123stella"}
+{"schemaVersion":1,"label":"","message":"123stella"}
