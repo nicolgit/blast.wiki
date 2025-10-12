@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"latest build","message":"2025.10.10.1748"}
+{"schemaVersion":1,"label":"latest build","message":"2025.10.12.0615"}
